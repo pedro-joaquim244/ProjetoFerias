@@ -1,0 +1,212 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins' sans-serif;
+  font-weight: 800;
+}
+
+body {
+  background-color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header {
+  width: 100%;
+  height: 64px;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+}
+
+/* ÍCONES CENTRAIS */
+.icones-centrais {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* LINKS DOS ÍCONES */
+.icones-centrais a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #121212;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+/* ÍCONE DA CASA */
+.icones-centrais a:first-child {
+  background-color: #ffffff;
+}
+
+/* ÍCONE DA MÚSICA (BRANCO) */
+.icones-centrais a:last-child {
+  background-color: #121212;
+}
+
+/* HOVER */
+.icones-centrais a:hover {
+  background-color: #2a2a2a;
+}
+
+.icones-centrais a:last-child:hover {
+  background-color: #e5e5e5;
+}
+
+/* TAMANHO DOS ÍCONES */
+.icones-centrais img {
+  width: 20px;
+  height: 20px;
+}
+
+/* HEADER DIREITA (PERFIL) */
+.header-right {
+  position: absolute;
+  right: 20px;
+}
+
+/* AVATAR */
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #2a2a2a;
+  /* cinza externo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #1e3264;
+  /* azul do avatar */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #2a2a2a;
+  /* cinza externo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #1e3264;
+  /* azul do avatar */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: 'poppins' sans-serif;
+}
+
+.album {
+  background-color: #080808;
+  width: 243px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 5px;
+  border-radius: 2px;
+  margin-left: 30px;
+  height: 280px;
+  gap: 4px;
+  border-radius: 32px;
+
+  &:hover {
+    background-color: #030303;
+    transition: 0.454s;
+    cursor: pointer;
+  }
+
+  img {
+    height: 164px;
+    width: 164px;
+  }
+
+  h4 {
+    margin-top: 10px;
+    color: #4d48a3;
+    font-weight: 1000;
+  }
+
+  p {
+    color: #e5e5e5;
+    font-size: 14px;
+  }
+
+
+}
+
+.AbaBuscaInicio {
+  color: #000;
+  border: 0px;
+  display: flex;
+  justify-content: center;
+  margin: 12px auto;
+  align-items: center;
+  background-color: #0c0c0c;
+  border-radius: 32px;
+  width: 300px;
+  height: 34px;
+  padding: 4px;
+
+  &:hover {
+    background-color: #e5e5e5;
+    transition: 0.366s;
+    cursor: pointer;
+
+  }
+}
+
+.AbaBuscaInicio::placeholder {
+  padding-left: 6px;
+  color: #646464;
+  text-align: center;
+  font-size: 17px;
+}
+
+
+.albuns-fileira {
+  display: flex;
+  gap: 36px;
+  justify-content: center;
+  margin-left: -20px;
+  margin-top: 35px;
+}
+
+
+.Titulo-Inicio {
+  color: #4d48a3;
+  margin: 32px auto;
+  display: flex;
+  justify-content: center;
+  font-size: 32px;
+
+
+}
