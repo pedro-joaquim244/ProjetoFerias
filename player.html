@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Music Player</title>
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+
+  <header>
+    <div class="icones-centrais">
+      <a href="index.html"><img src="imagens/icons8-casa-24.png" alt=""></a>
+
+      <a href="player.html"><img src="imagens/icons8-notas-musicais-64.png" alt=""></a>
+    </div>
+
+    <div class="header-right">
+      <a href="cadastro.html" class="profile">
+        <span class="avatar">P</span>
+      </a>
+    </div>
+  </header>
+
+<div class="player-container">
+
+  <div class="side-card">
+    <img src="imagens/music2.jfif" alt="Anterior">
+    <span class="tag">Eles</span>
+    <p><strong>Música anterior</strong></p>
+  </div>
+
+  <div class="main-card">
+    <img class="cover" src="imagens/music1.jfif" alt="Capa">
+
+    <h2>CINCO ESTRELAS, PT. 2</h2>
+
+    <div class="controls">
+      <button>⏮</button>
+      <button class="play">▶</button>
+      <button>⏭</button>
+    </div>
+
+    <div class="progress-container">
+      <span>01:37</span>
+      <input type="range" value="34">
+      <span>05:23</span>
+    </div>
+
+    <div class="volume">
+  <span class="volume-icon">🔊</span>
+  <input type="range" value="85">
+  <span class="volume-value">85%</span>
+</div>
+
+
+    <audio src="musica.mp3"></audio>
+  </div>
+
+  <div class="side-card">
+    <img src="imagens/music3.jpg" alt="Próxima">
+    <span class="tag">Nós</span>
+    <p><strong>Próxima música</strong></p>
+  </div>
+
+</div>
+
+</body>
+</html>

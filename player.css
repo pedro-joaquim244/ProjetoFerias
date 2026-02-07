@@ -1,0 +1,278 @@
+* {
+  box-sizing: border-box;
+  font-family: 'poppins', sans-serif;
+  font-weight: 900;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #000000, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  flex-direction: column;
+}
+
+.player-container {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin: 143px;
+}
+
+/* CARDS LATERAIS */
+.side-card {
+  width: 283px;
+  padding: 18px;
+  background: #1f1f1f;
+  border-radius: 18px;
+  text-align: center;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.side-card img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.side-card p {
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+
+.tag {
+  font-size: 20px;
+  color: #5a6cff;
+}
+
+/* PLAYER CENTRAL */
+.main-card {
+  width: 412px;
+  background: #161616;
+  border-radius: 22px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+}
+
+.cover {
+  width: 100%;
+  border-radius: 18px;
+  margin-bottom: 14px;
+}
+
+h2 {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* CONTROLES */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin: 16px 0;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.controls .play {
+  background: #5a6cff;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+/* BARRA DE PROGRESSO */
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.progress-container input {
+  flex: 1;
+}
+
+/* RANGE */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 5px;
+  background: #333;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+
+  width: 12px;
+  height: 12px;
+  background: #5a6cff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* VOLUME */
+/* VOLUME */
+.volume {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #b3b3b3;
+}
+
+.volume-icon {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+/* barra de volume menor */
+.volume input[type="range"] {
+  width: 290px;
+  height: 4px;
+  background: #333;
+  margin-left: 17px;
+  margin-right: 8px;
+}
+
+/* bolinha do volume */
+.volume input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+  background: #5a6cff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.volume-value {
+  min-width: 30px;
+  text-align: right;
+}
+
+
+/* HEADER */
+header {
+  width: 100%;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+}
+
+/* ÍCONES CENTRAIS */
+.icones-centrais {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* LINKS DOS ÍCONES */
+.icones-centrais a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #121212;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+/* ÍCONE DA CASA */
+.icones-centrais a:first-child {
+  background-color: #121212;
+}
+
+/* ÍCONE DA MÚSICA (BRANCO) */
+.icones-centrais a:last-child {
+  background-color: #ffffff;
+  
+}
+
+/* HOVER */
+.icones-centrais a:hover {
+  background-color: #2a2a2a;
+}
+
+.icones-centrais a:last-child:hover {
+  background-color: #e5e5e5;
+}
+
+/* TAMANHO DOS ÍCONES */
+.icones-centrais img {
+  width: 20px;
+  height: 20px;
+}
+
+/* HEADER DIREITA (PERFIL) */
+.header-right {
+  position: absolute;
+  right: 20px;
+}
+
+/* AVATAR */
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #2a2a2a;
+  /* cinza externo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #1e3264;
+  /* azul do avatar */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #2a2a2a;
+  /* cinza externo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #1e3264;
+  /* azul do avatar */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: 'poppins' sans-serif;
+}

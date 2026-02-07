@@ -1,0 +1,204 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins' sans-serif;
+  font-weight: 800;
+}
+
+body {
+  background-color: #000;
+  font-family: '', sans-serif;
+}
+
+/* HEADER */
+header {
+  width: 100%;
+  height: 64px;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+}
+
+/* ÍCONES CENTRAIS */
+.icones-centrais {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* LINKS DOS ÍCONES */
+.icones-centrais a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #121212;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+/* ÍCONE DA CASA */
+.icones-centrais a:first-child {
+  background-color: #121212;
+}
+
+/* ÍCONE DA MÚSICA (BRANCO) */
+.icones-centrais a:last-child {
+  background-color: #121212;
+}
+
+/* HOVER */
+.icones-centrais a:hover {
+  background-color: #ffffff;
+}
+
+.icones-centrais a:last-child:hover {
+  background-color: #e5e5e5;
+}
+
+/* TAMANHO DOS ÍCONES */
+.icones-centrais img {
+  width: 20px;
+  height: 20px;
+}
+
+/* HEADER DIREITA (PERFIL) */
+.header-right {
+  position: absolute;
+  right: 20px;
+}
+
+/* AVATAR */
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #ff0000;
+  /* cinza externo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #1e3264;
+  /* azul do avatar */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  /* cinza externo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #1e3264;
+  /* azul do avatar */
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: 'poppins' sans-serif;
+}
+
+
+/* ===== PERFIL ===== */
+
+.perfil-container {
+  display: flex;
+  margin-top: 118px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+/* Avatar grande */
+.perfil-avatar {
+  width: 194px;
+  height: 194px;
+  background: linear-gradient(180deg, #112769, #335ac9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.perfil-avatar span {
+  color: #fff;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+/* Infos */
+.perfil-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 486px;
+  font-family: 'poppins';
+}
+
+.perfil-linha {
+  background-color: #121212;
+  padding: 14px 18px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.perfil-label {
+  color: #4f6cff;
+  font-weight: 900;
+  font-family: 'poppins' sans-serif;
+
+}
+
+.perfil-valor {
+  color: #fff;
+  font-weight: 900;
+
+}
+
+/* Botão */
+.perfil-btn {
+  margin-top: 10px;
+  background-color: #4f6cff;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 24px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 20px;
+}
+
+.perfil-btn:hover {
+  background-color: #020827;
+}
